@@ -1,0 +1,47 @@
+{
+ "config": "configs/porto_v1_m.json",
+ "name": "B_turn_m_s2",
+ "iters": 400,
+ "batch": 512,
+ "lr": 0.0003,
+ "warm": 30,
+ "ema": 0.98,
+ "seed": 2,
+ "save_every": 100,
+ "gamma": 0.9,
+ "device": "cuda",
+ "turn_reward": true,
+ "turn_head": true,
+ "cfg": {
+  "dataset": "porto",
+  "artifacts": "artifacts/porto",
+  "step_s": 15,
+  "max_len": 480,
+  "tz_offset_h": 0,
+  "n_bins": 6,
+  "bin_hours": 4,
+  "max_offset": 3,
+  "lam": 0.03,
+  "lam_stop": 0.1,
+  "d_model": 64,
+  "layers": 2,
+  "heads": 4,
+  "bbox": {
+   "lat_0": 41.0597688825009,
+   "lat_1": 41.2394311174991,
+   "lon_0": -8.730198578439152,
+   "lon_1": -8.49160142156085
+  },
+  "grid": {
+   "step": 128.2051282051282,
+   "k_y": 111320,
+   "cell_m": 128.2051282051282,
+   "nx": 156,
+   "ny": 156
+  },
+  "release": {
+   "file": "release_M.npz",
+   "source_split": "train"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "config": "configs/geolife_v1_m.json",
+ "name": "B_turn_rw_m_s1",
+ "iters": 400,
+ "batch": 512,
+ "lr": 0.0003,
+ "warm": 30,
+ "ema": 0.98,
+ "seed": 1,
+ "save_every": 100,
+ "gamma": 0.9,
+ "device": "cuda",
+ "turn_reward": true,
+ "turn_head": false,
+ "cfg": {
+  "dataset": "geolife",
+  "artifacts": "artifacts/geolife",
+  "step_s": 30,
+  "max_len": 240,
+  "tz_offset_h": 8,
+  "n_bins": 6,
+  "bin_hours": 4,
+  "max_offset": 2,
+  "lam": 0.1,
+  "lam_stop": 0.1,
+  "d_model": 64,
+  "layers": 2,
+  "heads": 4,
+  "bbox": {
+   "lat_0": 39.75,
+   "lat_1": 40.1,
+   "lon_0": 116.15,
+   "lon_1": 116.6
+  },
+  "grid": {
+   "step": 250.0,
+   "k_y": 111195.0,
+   "cell_m": 250,
+   "nx": 154,
+   "ny": 156
+  },
+  "release": {
+   "file": "release_M.npz",
+   "source_split": "train"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+# Tested with Python 3.13
+torch>=2.7
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2          # attack
+scikit-learn>=1.5    # attack
+matplotlib>=3.8      # figures

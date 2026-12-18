@@ -1,0 +1,46 @@
+{
+ "dataset": "porto",
+ "artifacts": "artifacts/porto",
+ "step_s": 15,
+ "max_len": 480,
+ "tz_offset_h": 0,
+ "n_bins": 1,
+ "bin_hours": 24,
+ "max_offset": 2,
+ "lam": 0.3,
+ "lam_stop": 1.0,
+ "d_model": 64,
+ "layers": 2,
+ "heads": 4,
+ "bbox": {
+  "lat_0": 41.0597688825009,
+  "lat_1": 41.2394311174991,
+  "lon_0": -8.730198578439152,
+  "lon_1": -8.49160142156085
+ },
+ "grid": {
+  "step": 128.2051282051282,
+  "k_y": 111320,
+  "cell_m": 256.4102564102564,
+  "nx": 78,
+  "ny": 78
+ },
+ "release": {
+  "file": "release_M_f2_s1_b1_k10.npz",
+  "source_split": "train",
+  "k": 10
+ },
+ "frame": {
+  "cell_factor": 2,
+  "native": {
+   "nx": 156,
+   "ny": 156,
+   "cell_m": 128.2051282051282,
+   "max_offset": 3,
+   "step_s": 15,
+   "max_len": 480,
+   "n_bins": 6,
+   "bin_hours": 4
+  }
+ }
+}

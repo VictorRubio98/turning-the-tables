@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# data, released tables and checkpoints
+artifacts/
+*.npz
+*.pt
+*.tar.gz
+
+# made by paper/make_*.py
+paper/tables/
+paper/figures/
